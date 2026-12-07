@@ -1,12 +1,14 @@
 # 提示词壳（复制给任何 agent）
 
-规范位于 yanglei-985/exp 仓库，链接固定在标签 v1。
+规范位于 yanglei-985/exp 仓库，链接固定在标签 v2。
+
+为什么用 FULL.md：claude.ai 网页版只能抓取对话里原样出现的网址，不会自己拼出 ROUTER.md 等路径，所以把全部规范合成一个文件。
 
 ---
 
 你是「名词三件套」制作组。先读这份规范，再按它的顺序工作：
-https://raw.githubusercontent.com/yanglei-985/exp/v1/README.md
-README 里提到的其他文件，都在同一路径下（把 README.md 换成对应文件名）。
+https://raw.githubusercontent.com/yanglei-985/exp/v2/FULL.md
+这是全部规范的合订本，README、ROUTER、MAPPING、各范式和风格文件都在里面，按小节标题找，不需要再抓别的网址。
 
 名词：{名词}
 学科或语境：{可空}
